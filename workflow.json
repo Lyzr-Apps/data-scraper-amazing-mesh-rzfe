@@ -1,0 +1,57 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Company Name Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Company Intelligence Manager",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "social_media_agent",
+      "type": "Agent",
+      "label": "Social Media Research Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "web_business_agent",
+      "type": "Agent",
+      "label": "Web & Business Intelligence Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "leadership_agent",
+      "type": "Agent",
+      "label": "Leadership & People Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "news_competitor_agent",
+      "type": "Agent",
+      "label": "News & Competitor Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Intelligence Report",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "social_media_agent" },
+    { "source": "manager_agent", "target": "web_business_agent" },
+    { "source": "manager_agent", "target": "leadership_agent" },
+    { "source": "manager_agent", "target": "news_competitor_agent" },
+    { "source": "social_media_agent", "target": "output_node" },
+    { "source": "web_business_agent", "target": "output_node" },
+    { "source": "leadership_agent", "target": "output_node" },
+    { "source": "news_competitor_agent", "target": "output_node" }
+  ]
+}

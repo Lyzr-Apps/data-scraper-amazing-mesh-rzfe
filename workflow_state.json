@@ -1,0 +1,40 @@
+{
+  "manager": {
+    "agent_id": "699ff71d53661e46772f0920",
+    "name": "Company Intelligence Manager",
+    "type": "manager",
+    "provider": "OpenAI",
+    "model": "gpt-4.1",
+    "temperature": 0.3
+  },
+  "sub_agents": {
+    "social_media": {
+      "agent_id": "699ff6cc509dca78ad07efbe",
+      "name": "Social Media Research Agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.2
+    },
+    "web_business": {
+      "agent_id": "699ff6dcd867eb2be8b21dc0",
+      "name": "Web & Business Intelligence Agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.2
+    },
+    "leadership": {
+      "agent_id": "699ff6e98946719a86303aa9",
+      "name": "Leadership & People Agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.2
+    },
+    "news_competitor": {
+      "agent_id": "699ff6f9612ef60afacf50e7",
+      "name": "News & Competitor Agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.2
+    }
+  }
+}

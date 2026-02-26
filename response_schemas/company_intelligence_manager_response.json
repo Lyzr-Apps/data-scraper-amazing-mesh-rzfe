@@ -1,0 +1,212 @@
+{
+  "agent_name": "Company Intelligence Manager",
+  "agent_id": "699ff71d53661e46772f0920",
+  "description": "Coordinates all research sub-agents, routes the company name query to each specialist, aggregates and synthesizes all findings into a unified comprehensive intelligence report with sections for leadership, sentiment, metrics, competitors, and news",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "company_name": "string",
+    "summary": "string",
+    "overview": {
+      "industry": "string",
+      "founded": "string",
+      "headquarters": "string",
+      "employee_count": "string",
+      "revenue_estimate": "string",
+      "website": "string",
+      "description": "string",
+      "business_model": "string",
+      "funding_total": "string",
+      "key_products_services": [
+        "string"
+      ],
+      "recent_milestones": [
+        "string"
+      ],
+      "growth_indicators": [
+        {
+          "metric": "string",
+          "value": "string",
+          "trend": "string"
+        }
+      ]
+    },
+    "leadership": {
+      "leaders": [
+        {
+          "name": "string",
+          "title": "string",
+          "background": "string",
+          "linkedin_url": "string",
+          "notable_achievements": [
+            "string"
+          ]
+        }
+      ],
+      "board_members": [
+        {
+          "name": "string",
+          "role": "string",
+          "background": "string"
+        }
+      ],
+      "organizational_summary": "string"
+    },
+    "social_media": {
+      "platforms": [
+        {
+          "platform_name": "string",
+          "handle": "string",
+          "followers": "string",
+          "engagement_rate": "string",
+          "posting_frequency": "string",
+          "sentiment": "string",
+          "recent_topics": [
+            "string"
+          ]
+        }
+      ],
+      "overall_sentiment": "string",
+      "sentiment_score": "string",
+      "brand_perception_summary": "string"
+    },
+    "competitors": {
+      "competitors": [
+        {
+          "name": "string",
+          "industry": "string",
+          "description": "string",
+          "market_position": "string",
+          "key_differentiator": "string"
+        }
+      ],
+      "market_trends": [
+        "string"
+      ]
+    },
+    "news": {
+      "recent_news": [
+        {
+          "headline": "string",
+          "source": "string",
+          "date": "string",
+          "snippet": "string",
+          "url": "string"
+        }
+      ],
+      "funding_rounds": [
+        {
+          "round": "string",
+          "amount": "string",
+          "date": "string",
+          "investors": "string"
+        }
+      ]
+    },
+    "overall_sentiment": "string",
+    "sentiment_score": "string"
+  },
+  "example_response": {
+    "company_name": "sample string",
+    "summary": "sample string",
+    "overview": {
+      "industry": "sample string",
+      "founded": "sample string",
+      "headquarters": "sample string",
+      "employee_count": "sample string",
+      "revenue_estimate": "sample string",
+      "website": "sample string",
+      "description": "sample string",
+      "business_model": "sample string",
+      "funding_total": "sample string",
+      "key_products_services": [
+        "sample string"
+      ],
+      "recent_milestones": [
+        "sample string"
+      ],
+      "growth_indicators": [
+        {
+          "metric": "sample string",
+          "value": "sample string",
+          "trend": "sample string"
+        }
+      ]
+    },
+    "leadership": {
+      "leaders": [
+        {
+          "name": "sample string",
+          "title": "sample string",
+          "background": "sample string",
+          "linkedin_url": "sample string",
+          "notable_achievements": [
+            "sample string"
+          ]
+        }
+      ],
+      "board_members": [
+        {
+          "name": "sample string",
+          "role": "sample string",
+          "background": "sample string"
+        }
+      ],
+      "organizational_summary": "sample string"
+    },
+    "social_media": {
+      "platforms": [
+        {
+          "platform_name": "sample string",
+          "handle": "sample string",
+          "followers": "sample string",
+          "engagement_rate": "sample string",
+          "posting_frequency": "sample string",
+          "sentiment": "sample string",
+          "recent_topics": [
+            "sample string"
+          ]
+        }
+      ],
+      "overall_sentiment": "sample string",
+      "sentiment_score": "sample string",
+      "brand_perception_summary": "sample string"
+    },
+    "competitors": {
+      "competitors": [
+        {
+          "name": "sample string",
+          "industry": "sample string",
+          "description": "sample string",
+          "market_position": "sample string",
+          "key_differentiator": "sample string"
+        }
+      ],
+      "market_trends": [
+        "sample string"
+      ]
+    },
+    "news": {
+      "recent_news": [
+        {
+          "headline": "sample string",
+          "source": "sample string",
+          "date": "sample string",
+          "snippet": "sample string",
+          "url": "sample string"
+        }
+      ],
+      "funding_rounds": [
+        {
+          "round": "sample string",
+          "amount": "sample string",
+          "date": "sample string",
+          "investors": "sample string"
+        }
+      ]
+    },
+    "overall_sentiment": "sample string",
+    "sentiment_score": "sample string"
+  }
+}
